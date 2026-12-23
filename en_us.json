@@ -1,0 +1,13 @@
+{
+  "key.category.tiraitems.general": "Tira Items",
+  "key.tiraitems.menu": "Open item selector",
+  "key.tiraitems.tirar": "Drop selected items",
+  "tiraitems.titulo": "Item selector",
+  "tiraitems.titulo_contador": "Item selector (%s selected)",
+  "tiraitems.buscar": "Search...",
+  "tiraitems.ver_elegidos": "Show selected",
+  "tiraitems.ver_todos": "Show all",
+  "tiraitems.limpiar": "Clear",
+  "tiraitems.nada": "No selected items in your inventory",
+  "tiraitems.tiradas": "Stacks dropped: %s"
+}

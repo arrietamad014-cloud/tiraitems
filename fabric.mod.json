@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "tiraitems",
+  "version": "${version}",
+  "name": "Tira Items",
+  "description": "Selecciona items y tiralos todos con una tecla.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.tiraitems.TiraItemsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

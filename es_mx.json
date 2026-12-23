@@ -1,0 +1,13 @@
+{
+  "key.category.tiraitems.general": "Tira Items",
+  "key.tiraitems.menu": "Abrir selector de items",
+  "key.tiraitems.tirar": "Tirar items seleccionados",
+  "tiraitems.titulo": "Selector de items",
+  "tiraitems.titulo_contador": "Selector de items (%s elegidos)",
+  "tiraitems.buscar": "Buscar...",
+  "tiraitems.ver_elegidos": "Ver elegidos",
+  "tiraitems.ver_todos": "Ver todos",
+  "tiraitems.limpiar": "Limpiar",
+  "tiraitems.nada": "No tienes items seleccionados en el inventario",
+  "tiraitems.tiradas": "Pilas tiradas: %s"
+}

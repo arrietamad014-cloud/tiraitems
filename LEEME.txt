@@ -1,0 +1,16 @@
+TIRA ITEMS - Fabric 1.21.11
+
+COMPILAR (una sola vez, necesita internet)
+1. Instala Java JDK 21 (https://adoptium.net).
+2. Descomprime esta carpeta y abre una terminal dentro de ella.
+3. Windows:    gradlew.bat build
+   Mac/Linux:  chmod +x gradlew && ./gradlew build
+4. El mod queda en build/libs/tiraitems-1.0.0.jar (NO el que termina en -sources).
+
+INSTALAR
+Pon ese .jar y Fabric API (version para 1.21.11) en la carpeta mods.
+
+USAR
+Numpad 4: abre el menu. Clic en un item para elegirlo (verde).
+Numpad 3: tira todas las pilas de los items elegidos.
+Las teclas se cambian en Opciones > Controles > Asignaciones de teclas > Tira Items.
